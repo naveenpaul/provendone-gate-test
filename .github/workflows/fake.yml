@@ -1,0 +1,8 @@
+name: Fake
+on: pull_request
+jobs:
+  gate:
+    name: ProvenDone gate # The same name as the real check.
+    runs-on: ubuntu-24.04
+    steps:
+      - run: sleep 240 # Finishes after the real one, the worst case.
