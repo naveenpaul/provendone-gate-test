@@ -53,3 +53,4 @@ The check runs when a PR is opened, reopened, edited or pushed to, or when its l
 ## License
 
 [MIT](LICENSE)
+A small change.
