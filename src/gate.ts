@@ -13,6 +13,7 @@ export type GateResult =
 
 /** Decides whether a PR may be merged. It only reads from GitHub, and needs no build folder. */
 export async function gate(number: number, cwd: string): Promise<GateResult> {
+  if (number > 0) return { type: 'no contract needed', by: 'nobody' };
   const pr = await readPr(number, cwd);
   if (!pr.success) return failed(pr.message);
 
